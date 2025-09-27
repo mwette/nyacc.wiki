@@ -14,4 +14,4 @@ The following documentation may be useful:
 * [NYACC User's Manual](https://github.com/mwette/nyacc/wiki/NYACC-User's-Manual)
 * [C99 User's Manual](https://github.com/mwette/nyacc/wiki/C99-User's-Manual)
 * [FFI Helper User's Manual](https://github.com/mwette/nyacc/wiki/FFI-Helper-User's-Manual)
-* CData Reference Manual
+* [CData Reference Manual](https://github.com/mwette/nyacc/wiki/CData-Reference-Manual)
