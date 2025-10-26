@@ -12,6 +12,6 @@ parsers to allow execution with Guile as extension languages.
 
 The following documentation may be useful:
 * [NYACC User Manual](https://github.com/mwette/nyacc/wiki/NYACC-User-Manual)
-* [C99 User Manual](https://github.com/mwette/nyacc/wiki/C99-Users-Manual)
+* [C99 User Manual](https://github.com/mwette/nyacc/wiki/C99-User-Manual)
 * [FFI Helper User Manual](https://github.com/mwette/nyacc/wiki/FFI-Helper-User-Manual)
 * [CData Reference Manual](https://github.com/mwette/nyacc/wiki/CData-Reference-Manual)
